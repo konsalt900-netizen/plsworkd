@@ -1,0 +1,9 @@
+[
+  {
+    "modid": "threelame",
+    "name": "3 lame.exe",
+    "description": "A stalker that follows you, leaves clues, and eventually attacks.",
+    "version": "1.0",
+    "mcversion": "1.12.2"
+  }
+]
